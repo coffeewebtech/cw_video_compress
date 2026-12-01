@@ -1,4 +1,6 @@
 import Flutter
+import Foundation
+import UIKit
 import AVFoundation
 
 public class CwVideoCompressPlugin: NSObject, FlutterPlugin {

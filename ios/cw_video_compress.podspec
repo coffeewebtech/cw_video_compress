@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'cw_video_compress'
-  s.version          = '1.0.0'
+  s.version          = '1.0.1'
   s.swift_version    = '5.0'
   s.summary          = 'Video compress plugin with Swift Package Manager support.'
   s.description      = <<-DESC

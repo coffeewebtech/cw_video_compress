@@ -1,3 +1,7 @@
+## 1.0.1
+
+* Fix iOS SPM build: add missing Foundation/UIKit imports in Swift sources.
+
 ## 1.0.0
 
 * Initial public release of `cw_video_compress`.

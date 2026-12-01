@@ -2,7 +2,7 @@ name: cw_video_compress
 description: >
   Compress video, strip audio, and generate thumbnails. Maintained fork of
   video_compress with Swift Package Manager support and AGP 8+ namespace fix.
-version: 1.0.0
+version: 1.0.1
 homepage: https://github.com/coffeewebtech/cw_video_compress
 repository: https://github.com/coffeewebtech/cw_video_compress
 issue_tracker: https://github.com/coffeewebtech/cw_video_compress/issues
