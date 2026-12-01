@@ -1,3 +1,7 @@
+## 1.0.2
+
+* Android: remove `kotlin-android` plugin for AGP 9+ built-in Kotlin compatibility.
+
 ## 1.0.1
 
 * Fix iOS SPM build: add missing Foundation/UIKit imports in Swift sources.
