@@ -1,0 +1,6 @@
+example_tmp/
+.dart_tool/
+build/
+**/build/
+.idea/
+*.iml

@@ -1,0 +1,16 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - example/**
+    - example_tmp/**
+    - build/**
+    - android/**
+    - ios/**
+
+linter:
+  rules:
+    constant_identifier_names: false
+    unnecessary_library_name: false
+    avoid_types_as_parameter_names: false
+    use_super_parameters: false
